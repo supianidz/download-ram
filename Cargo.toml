@@ -1,0 +1,14 @@
+[package]
+name = "download-ram"
+version = "0.1.0"
+edition = "2024"
+description = "Parodi GUI/TUI Beli & Download RAM untuk Linux"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.28"
+eframe = "0.31"
+libc = "0.2"
+qrcode = "0.14"
+ratatui = "0.29"
+signal-hook = "0.3"
