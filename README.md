@@ -6,6 +6,12 @@ Choose your preferred RAM brand, DDR generation, clock speed (MT/s), and additio
 
 > **Disclaimer:** This is a parody/prank application. It does **not** add real physical memory and does **not** charge real money (the QRIS payload uses a fictional merchant ID). All OS-level modifications are **100% temporary** and automatically cleaned up when the app exits—including on `Ctrl+C`, window close, or `kill -9`.
 
+## Demo
+
+[![DOWNLOAD RAM Demo](assets/demo.webp)](assets/demo.mp4)
+
+> Click the preview above or open [`assets/demo.mp4`](assets/demo.mp4) to watch the full-speed HD video.
+
 ## Features
 
 - **Single-Binary Architecture (`clap`):**
